@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Flappy Bird Mini</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="wrap">
+    <header class="topbar">
+        <div class="title">Flappy Bird Mini</div>
+        <div class="hint">Space / ↑ / Click / Tap to flap • P to pause</div>
+    </header>
+
+    <section class="stage">
+        <canvas id="game" width="420" height="640" aria-label="Flappy Bird game canvas"></canvas>
+
+        <div class="hud">
+            <div class="score">
+                <span class="label">Score</span>
+                <span id="scoreValue" class="value">0</span>
+            </div>
+            <div class="best">
+                <span class="label">Best</span>
+                <span id="bestValue" class="value">0</span>
+            </div>
+        </div>
+
+        <div id="overlay" class="overlay">
+            <div class="card">
+                <h1 id="overlayTitle">Flappy Bird</h1>
+                <p id="overlayText">Press Space / Click / Tap to start.</p>
+                <button id="overlayBtn" class="btn">Start</button>
+                <p class="tiny">
+                    Controls: Space / ↑ / Click / Tap • Pause: P
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <span>Tip: Try small, quick taps.</span>
+    </footer>
+</main>
+
+<script src="game.js"></script>
+</body>
+</html>
